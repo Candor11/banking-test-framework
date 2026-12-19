@@ -3,6 +3,7 @@
   <test name="Banking">
     <packages>
       <package name="com.candor.banking.tests"/>
+      <package name="com.candor.banking.api"/>
     </packages>
   </test>
 </suite>
