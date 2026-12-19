@@ -1,5 +1,6 @@
 package com.candor.banking.tests;
 
+import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -7,6 +8,7 @@ import java.nio.file.Path;
 import com.candor.banking.Config;
 import com.candor.banking.pages.AccountsPage;
 import com.candor.banking.pages.LoginPage;
+import io.qameta.allure.Allure;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
@@ -54,7 +56,9 @@ public abstract class BaseTest {
         Path file = Path.of("target", "screenshots", testName + ".png");
         try {
             Files.createDirectories(file.getParent());
-            Files.write(file, ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES));
+            byte[] image = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
+            Files.write(file, image);
+            Allure.addAttachment("Screenshot", "image/png", new ByteArrayInputStream(image), ".png");
             System.out.println("Screenshot saved: " + file.toAbsolutePath());
         } catch (IOException e) {
             System.out.println("Could not save screenshot: " + e.getMessage());

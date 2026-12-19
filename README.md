@@ -1,5 +1,8 @@
 # Banking Test Automation Framework
 
+[![Tests](https://github.com/Candor11/banking-test-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/Candor11/banking-test-framework/actions/workflows/tests.yml)
+**[Latest test report](https://candor11.github.io/banking-test-framework/)**
+
 Automated UI tests for [ParaBank](https://parabank.parasoft.com), a public practice banking site.
 
 **Stack:** Java 17+, Selenium 4, TestNG, Maven. Page Object Model design.
@@ -13,5 +16,5 @@ Automated UI tests for [ParaBank](https://parabank.parasoft.com), a public pract
 - [x] Open account, fund transfer and bill payment tests
 - [ ] Loan request and transaction search tests
 - [x] Screenshot saved when a test fails
-- [ ] Visual report
-- [ ] Automatic runs (CI)
+- [x] Visual report (Allure)
+- [x] Automatic runs on every change (GitHub Actions)
