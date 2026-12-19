@@ -10,6 +10,8 @@ Automated UI tests for [ParaBank](https://parabank.parasoft.com), a public pract
 
 ## Status
 - [x] Project setup and first login test
-- [ ] More banking scenarios (accounts, transfer, bills, loans)
-- [ ] Screenshots and visual report
+- [x] Open account, fund transfer and bill payment tests
+- [ ] Loan request and transaction search tests
+- [x] Screenshot saved when a test fails
+- [ ] Visual report
 - [ ] Automatic runs (CI)
